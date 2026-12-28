@@ -1,3 +1,17 @@
 node_modules/
 .env
+.env.*
+!.env.example
 *.log
+
+# Generated copies of the frontend bundle
+/frontend_index.html
+/main.js
+
+# Local tooling and test output
+.vercel/
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

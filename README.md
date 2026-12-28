@@ -4,6 +4,16 @@ A **production-ready, full-stack educational platform** for students, teachers, 
 
 ---
 
+## Screenshots
+
+The student dashboard shows upcoming deadlines, assignment progress, and attendance. These screenshots use sample data from a local build.
+
+![Student dashboard with upcoming assignments, completion rate, and attendance](docs/screenshots/dashboard.png)
+
+| My Courses | Create account |
+|:---:|:---:|
+| [![Six course cards showing instructors, credits, and enrollment](docs/screenshots/courses.png)](docs/screenshots/courses.png) | [![Registration form with student and teacher options](docs/screenshots/register.png)](docs/screenshots/register.png) |
+
 ## ✨ Features
 
 | Feature | Student | Teacher | Admin |
